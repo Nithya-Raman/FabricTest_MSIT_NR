@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SQLDatabase",
+    "displayName": "WritebackDB"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ce8cb616-5d64-b357-4914-c9bec5ed1f61"
+  }
+}
