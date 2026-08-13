@@ -113,6 +113,29 @@
       "sidecarHydrationStatus": 10,
       "status": 10,
       "visualId": "019fd53d-e856-7109-9875-8ce1205d5977"
+    },
+    {
+      "boundToFilterContext": 10,
+      "columnMeta": {
+        "data_type": "Number",
+        "description": null,
+        "id": "2153481610277865309",
+        "label": "Total COGS",
+        "measure_type": {
+          "Native": {
+            "measure_role": "ACMeasure"
+          }
+        },
+        "name": "Total COGS"
+      },
+      "dataInputType": 6,
+      "description": null,
+      "measureGuid": "2153481610277865309",
+      "name": "Total COGS",
+      "sidecarHydrationLeaseAt": null,
+      "sidecarHydrationStatus": 10,
+      "status": 10,
+      "visualId": "019fd53d-e856-7109-9875-8ce1205d5977"
     }
   ]
 }
